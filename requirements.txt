@@ -1,0 +1,12 @@
+Flask
+requests
+flasgger
+flask-cors
+langchain_openai 
+langchain_core
+sqlalchemy
+PyJwt
+python-dotenv
+Flask-Caching
+oci
+pytz>=2022.1

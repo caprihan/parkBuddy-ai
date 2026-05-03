@@ -1,0 +1,4 @@
+{
+  "verbosity": "high",
+  "database_url": "sqlite:///./app.db"
+}
